@@ -702,60 +702,60 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vue/compiler-core@npm:3.5.46":
-  version: 3.5.46
-  resolution: "@vue/compiler-core@npm:3.5.46"
+"@vue/compiler-core@npm:3.5.47":
+  version: 3.5.47
+  resolution: "@vue/compiler-core@npm:3.5.47"
   dependencies:
     "@babel/parser": ^7.29.12
-    "@vue/shared": 3.5.46
+    "@vue/shared": 3.5.47
     entities: ^7.0.1
     estree-walker: ^2.0.2
-    source-map-js: ^1.2.3
-  checksum: 4a92ef022ce95cbe1f020352cd5f6d8264c03a62f79396781d3e53e62dd70103d1da232b2ee05f52406acd50999324693a7b2735e2d6e48a1f18567f83472628
+    source-map-js: ^1.3.0
+  checksum: 93db10e98d71762cd1e84161f26c041985357fa5922d25ccef32a282a0d3b8e48f46bd507b9deb0bb7e4526f1bc0606d8c86ce6acf81a4d479d43891d6c0cf4f
   languageName: node
   linkType: hard
 
-"@vue/compiler-dom@npm:3.5.46":
-  version: 3.5.46
-  resolution: "@vue/compiler-dom@npm:3.5.46"
+"@vue/compiler-dom@npm:3.5.47":
+  version: 3.5.47
+  resolution: "@vue/compiler-dom@npm:3.5.47"
   dependencies:
-    "@vue/compiler-core": 3.5.46
-    "@vue/shared": 3.5.46
-  checksum: ec9781646f63a4a05d3c5b459c0d48b5f0f7eee70f3b492487ed30caf546ff271aa6d37299b99202dcc43eef222e3ed493004b23edad5a99b9f97d139499efe7
+    "@vue/compiler-core": 3.5.47
+    "@vue/shared": 3.5.47
+  checksum: f4add15fd75f493b7bacedb9089764b89d5dbc3fcfde0ec1fdfbb9489d4b3c3ff1795f8055d96d90b7912c187f08aaa99b2dd61a4cbfd19fbcdd73a2062f13f5
   languageName: node
   linkType: hard
 
 "@vue/compiler-sfc@npm:^3.5.0":
-  version: 3.5.46
-  resolution: "@vue/compiler-sfc@npm:3.5.46"
+  version: 3.5.47
+  resolution: "@vue/compiler-sfc@npm:3.5.47"
   dependencies:
     "@babel/parser": ^7.29.12
-    "@vue/compiler-core": 3.5.46
-    "@vue/compiler-dom": 3.5.46
-    "@vue/compiler-ssr": 3.5.46
-    "@vue/shared": 3.5.46
+    "@vue/compiler-core": 3.5.47
+    "@vue/compiler-dom": 3.5.47
+    "@vue/compiler-ssr": 3.5.47
+    "@vue/shared": 3.5.47
     estree-walker: ^2.0.2
     magic-string: ^0.30.21
     postcss: ^8.5.32
-    source-map-js: ^1.2.3
-  checksum: 4d2155e7b707dcd307d4dc0884ab44811d70428ab0d3f74f6bf4ab38b0b857944c2f0ab3242afeedae8ad9bce08aa9a17755998d9ecce91397a2e6e57c1af237
+    source-map-js: ^1.3.0
+  checksum: 1c996ce20dc760def8812625e8131edb40d737ea27a23a2932b8961f11ef238d414fcb55dd74ca22d1bf712e1e03e5b8ac0da6ad418f2926155240232e2be42c
   languageName: node
   linkType: hard
 
-"@vue/compiler-ssr@npm:3.5.46":
-  version: 3.5.46
-  resolution: "@vue/compiler-ssr@npm:3.5.46"
+"@vue/compiler-ssr@npm:3.5.47":
+  version: 3.5.47
+  resolution: "@vue/compiler-ssr@npm:3.5.47"
   dependencies:
-    "@vue/compiler-dom": 3.5.46
-    "@vue/shared": 3.5.46
-  checksum: 436dda5552fb4d0ce0e91f64c2a76b5b3d674177a35310d61bdae3d9d6bc9fbb577471bd76bbf27fca0d62982fe8551b40ad4df9601313e19cf5a381eee8b8e2
+    "@vue/compiler-dom": 3.5.47
+    "@vue/shared": 3.5.47
+  checksum: 17a9ba0083566cc2377a4c9f4477df0c6d360ab3e47133e436617c25a1443076c5b2303f310904ba4d9ba13a262334654d47fee04f8bc1cce6cbc6cd38dcfeae
   languageName: node
   linkType: hard
 
-"@vue/shared@npm:3.5.46":
-  version: 3.5.46
-  resolution: "@vue/shared@npm:3.5.46"
-  checksum: e6c461620c9835135a86c32fe822b2b8e19520924d2848c5c3547668fc7a80801e040c44cddc67211e82fb96cc5bc44a0bb51be45848499313c3ea4ddaedf4c1
+"@vue/shared@npm:3.5.47":
+  version: 3.5.47
+  resolution: "@vue/shared@npm:3.5.47"
+  checksum: e63134bb3eb0a362f6bc01a1fb2f0fd70f7dadd70bb0087f8b003e825610a575374152e87cc32d68159ceca139e6d2b9b19bf5629a915ba5ddb954373caee05f
   languageName: node
   linkType: hard
 
@@ -1485,10 +1485,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"source-map-js@npm:^1.2.1, source-map-js@npm:^1.2.2, source-map-js@npm:^1.2.3":
+"source-map-js@npm:^1.2.1, source-map-js@npm:^1.2.2":
   version: 1.2.4
   resolution: "source-map-js@npm:1.2.4"
   checksum: 7ad68b0f3b0167d4bc3e8507b5140a1d8de032a5ac42169e0007628a4e67d6d2e97d1f171274481475bb6331500ec31f0a43e25fd178f9d4251e2c0fbbeb2856
+  languageName: node
+  linkType: hard
+
+"source-map-js@npm:^1.3.0":
+  version: 1.3.0
+  resolution: "source-map-js@npm:1.3.0"
+  checksum: a11469ba7e1492f257aa97f88409bfc0787cd43e2bdbdfe502de689859cdc39a234174b6dc5528dc140d07dbdd650463151bbd482a1287bd60cfc237087fd038
   languageName: node
   linkType: hard
 
